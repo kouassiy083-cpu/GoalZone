@@ -1,0 +1,6 @@
+{
+  "name": "GaolZone",
+  "description": "GaolZone — Plateforme complète d'organisation et de gestion de tournois de football : poules, phases finales, classements, statistiques, paris et rapport officiel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
